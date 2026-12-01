@@ -49,4 +49,4 @@ Focused on **Machine Learning engineering** and **mathematical modeling** — bu
 ```text
 ML & Modeling    Scikit-learn · XGBoost · LightGBM · PyTorch · Statsmodels
 Data & Math      Python · NumPy · Pandas · SciPy · SQL · R
-Deployment       Streamlit · Git · GitHub · Linux · React / Three.js
+Deployment       Streamlit · Git · GitHub
