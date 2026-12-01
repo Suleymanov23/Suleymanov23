@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=suleymanov23&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F243627718%3Fu%3D336ee914880331874333209ca312bff601825857%26v%3D4" alt="suleymanov23 hero visual" />
+  <a href="https://github.com/Suleymanov23?tab=repositories">
+    <img src="https://www.gitskins.com/api/section/hero?username=suleymanov23&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F243627718%3Fu%3D336ee914880331874333209ca312bff601825857%26v%3D4" alt="suleymanov23 hero visual" />
+  </a>
 </p>
 
 <p align="center">
@@ -30,15 +32,19 @@ Focused on **Machine Learning engineering** and **mathematical modeling** — bu
 <br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=suleymanov23&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F243627718%3Fu%3D336ee914880331874333209ca312bff601825857%26v%3D4" alt="suleymanov23 projects visual" />
+  <a href="https://github.com/Suleymanov23/Bank_Customer_Churn_Analysis">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Suleymanov23&repo=Bank_Customer_Churn_Analysis&theme=tokyonight&bg_color=0D1117&border_color=1E293B&title_color=38BDF8&icon_color=38BDF8" width="48%" />
+  </a>
+  <a href="https://github.com/Suleymanov23/hr-attrition-analysis">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Suleymanov23&repo=hr-attrition-analysis&theme=tokyonight&bg_color=0D1117&border_color=1E293B&title_color=38BDF8&icon_color=38BDF8" width="48%" />
+  </a>
+  <a href="https://github.com/Suleymanov23/ecommerce-A-B-testing-analysis">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Suleymanov23&repo=ecommerce-A-B-testing-analysis&theme=tokyonight&bg_color=0D1117&border_color=1E293B&title_color=38BDF8&icon_color=38BDF8" width="48%" />
+  </a>
+  <a href="https://github.com/Suleymanov23/ecommerce-cohort-analysis">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Suleymanov23&repo=ecommerce-cohort-analysis&theme=tokyonight&bg_color=0D1117&border_color=1E293B&title_color=38BDF8&icon_color=38BDF8" width="48%" />
+  </a>
 </p>
-
-- [Bank_Customer_Churn_Analysis](https://github.com/Suleymanov23/Bank_Customer_Churn_Analysis) — End-to-end ML churn prediction portal built on a Bronze/Silver/Gold data architecture with a threshold-tuned Random Forest classifier (78.5% recall) and Streamlit inference app.
-- [hr-attrition-analysis](https://github.com/Suleymanov23/hr-attrition-analysis) — Statistical modeling and hypothesis testing on employee attrition (10K records), isolating true turnover drivers via significance testing.
-- [ecommerce-A-B-testing-analysis](https://github.com/Suleymanov23/ecommerce-A-B-testing-analysis) — Experimentation pipeline with ICE/RICE hypothesis prioritization and statistical inference to optimize conversion and revenue.
-- [ecommerce-cohort-analysis](https://github.com/Suleymanov23/ecommerce-cohort-analysis) — Longitudinal behavioral segmentation, ARPU modeling, and weekly retention/churn tracking across a full year of e-commerce transactions.
-- [megaline-plan-analysis-project](https://github.com/Suleymanov23/megaline-plan-analysis-project) — Statistical revenue comparison and user behavior modeling across telecom tariff plans using hypothesis testing.
-- [Instracart-Analysis-Project](https://github.com/Suleymanov23/Instracart-Analysis-Project) — Large-scale consumer basket and reorder pattern analysis using Python.
 
 </details>
 
